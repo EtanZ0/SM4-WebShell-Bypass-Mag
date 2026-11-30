@@ -321,6 +321,16 @@ php -l /tmp/shell.php
 
 ---
 
+## 当前免杀效果
+
+![火绒](docs/shots/7c3280f12594482351200657cfc8a702.png)
+
+![火绒](docs/shots/7637f43c123cf7a7aa1fcef19266b872.png)
+
+![360](docs/shots/f6026fad7d2f054632de0e24a8cc11e3.png)
+
+---
+
 ## Roadmap
 
 - 精简 op profile（`db/net/selfdel/stream` 可选关闭）
